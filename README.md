@@ -7,37 +7,37 @@ farmer and buyer profiles, marketplace access, equipment rental
 information, and government-scheme resources through a responsive web
 interface.
 
-> **Project type:** Full-stack web application\
-> **Frontend:** React, Vite, Tailwind CSS\
-> **Backend:** Node.js, Express.js\
-> **Database:** MongoDB Atlas\
-> **Authentication:** Database-backed user registration and OTP
-> verification\
-> **Internationalization:** i18next
+> \*\*Project type:\*\* Full-stack web application\\
+> \*\*Frontend:\*\* React, Vite, Tailwind CSS\\
+> \*\*Backend:\*\* Node.js, Express.js\\
+> \*\*Database:\*\* MongoDB Atlas\\
+> \*\*Authentication:\*\* Database-backed user registration and OTP
+> verification\\
+> \*\*Internationalization:\*\* i18next
 
-------------------------------------------------------------------------
+\---
 
 ## 📌 Table of Contents
 
--   [Overview](#-overview)
--   [Problem Statement](#-problem-statement)
--   [Objectives](#-objectives)
--   [Key Features](#-key-features)
--   [User Roles](#-user-roles)
--   [Technology Stack](#-technology-stack)
--   [Application Structure](#-application-structure)
--   [Getting Started](#-getting-started)
--   [Environment Variables](#-environment-variables)
--   [Authentication Flow](#-authentication-flow)
--   [Multilingual Support](#-multilingual-support)
--   [API Overview](#-api-overview)
--   [Database Overview](#-database-overview)
--   [Testing](#-testing)
--   [Future Enhancements](#-future-enhancements)
--   [Contributing](#-contributing)
--   [License](#-license)
+* [Overview](#-overview)
+* [Problem Statement](#-problem-statement)
+* [Objectives](#-objectives)
+* [Key Features](#-key-features)
+* [User Roles](#-user-roles)
+* [Technology Stack](#-technology-stack)
+* [Application Structure](#-application-structure)
+* [Getting Started](#-getting-started)
+* [Environment Variables](#-environment-variables)
+* [Authentication Flow](#-authentication-flow)
+* [Multilingual Support](#-multilingual-support)
+* [API Overview](#-api-overview)
+* [Database Overview](#-database-overview)
+* [Testing](#-testing)
+* [Future Enhancements](#-future-enhancements)
+* [Contributing](#-contributing)
+* [License](#-license)
 
-------------------------------------------------------------------------
+\---
 
 ## 🌱 Overview
 
@@ -65,64 +65,64 @@ access, equipment rental information, and government-related resources.
 
 ## 🎯 Objectives
 
--   Connect farmers and buyers through a common digital platform.
--   Provide separate registration and profile experiences for farmers
-    and buyers.
--   Store user information securely in a MongoDB database.
--   Support OTP-based verification for account authentication workflows.
--   Make agricultural information more accessible through a multilingual
-    interface.
--   Organize marketplace, equipment rental, and government-resource
-    sections in one application.
--   Provide a responsive and user-friendly experience.
+* Connect farmers and buyers through a common digital platform.
+* Provide separate registration and profile experiences for farmers
+and buyers.
+* Store user information securely in a MongoDB database.
+* Support OTP-based verification for account authentication workflows.
+* Make agricultural information more accessible through a multilingual
+interface.
+* Organize marketplace, equipment rental, and government-resource
+sections in one application.
+* Provide a responsive and user-friendly experience.
 
 ## ✨ Key Features
 
-### 1. Role-based Registration
+### 1\. Role-based Registration
 
 Users can register as either a **Farmer** or a **Buyer**. The
 application collects information relevant to the selected user type.
 
-### 2. Farmer Profile
+### 2\. Farmer Profile
 
 Farmer registration/profile information can include:
 
--   Full name
--   Email address
--   Mobile number
--   Location
--   Land size
--   Crops grown
--   Aadhaar-related field, where required by the application's current
-    implementation
+* Full name
+* Email address
+* Mobile number
+* Location
+* Land size
+* Crops grown
+* Aadhaar-related field, where required by the application's current
+implementation
 
-### 3. Buyer Registration and Profile
+### 3\. Buyer Registration and Profile
 
 Buyer information can include:
 
--   Contact name
--   Email address
--   Mobile number
--   Company name
--   Business type
--   GST number
+* Contact name
+* Email address
+* Mobile number
+* Company name
+* Business type
+* GST number
 
-### 4. Marketplace
+### 4\. Marketplace
 
 The marketplace section provides the foundation for connecting farmers
 and buyers and discovering agricultural products or opportunities.
 
-### 5. Equipment Rental
+### 5\. Equipment Rental
 
 A dedicated section presents agricultural equipment rental information,
 helping users discover equipment-related services.
 
-### 6. Government Resources
+### 6\. Government Resources
 
 A dedicated section brings government-scheme and agriculture-related
 information together for easier access.
 
-### 7. OTP Verification
+### 7\. OTP Verification
 
 The authentication workflow supports verification using an email address
 or mobile number. OTP records are managed by the backend, with expiry
@@ -132,78 +132,84 @@ and verification status handled by the application.
 configuration used by the project. Never commit provider credentials,
 OTP secrets, or database credentials to source control.
 
-### 8. Multilingual Interface
+### 8\. Multilingual Interface
 
 The application uses i18next for language support. The project has
 included locale resources for languages such as:
 
--   English
--   Hindi
--   Marathi
--   Gujarati
--   Bengali
--   Tamil
--   Telugu
--   Kannada
--   Punjabi
--   Odia
--   Malayalam
+* English
+* Hindi
+* Marathi
+* Gujarati
+* Bengali
+* Tamil
+* Telugu
+* Kannada
+* Punjabi
+* Odia
+* Malayalam
 
 The languages actually exposed in the language selector depend on the
 current frontend configuration.
 
-### 9. Responsive User Interface
+### 9\. Responsive User Interface
 
 The React frontend uses Tailwind CSS to build a layout that adapts to
 different screen sizes.
 
-------------------------------------------------------------------------
+\---
 
 ## 👥 User Roles
 
-  -----------------------------------------------------------------------
-  Role                                Main capabilities
-  ----------------------------------- -----------------------------------
-  Farmer                              Register, maintain farmer details,
-                                      provide location and crop
-                                      information, and access marketplace
-                                      and agricultural service sections.
+\---
 
-  Buyer                               Register with business details,
-                                      maintain buyer information, and
-                                      access marketplace features.
-  -----------------------------------------------------------------------
+Role                                Main capabilities
+
+\---
+
+Farmer                              Register, maintain farmer details,
+provide location and crop
+information, and access marketplace
+and agricultural service sections.
+
+Buyer                               Register with business details,
+maintain buyer information, and
+access marketplace features.
+---
 
 Access to individual actions should be controlled by the authentication
 and role checks implemented by the backend.
 
 ## 🧰 Technology Stack
 
-  -----------------------------------------------------------------------
-  Layer                               Technologies
-  ----------------------------------- -----------------------------------
-  Frontend                            React, Vite, JavaScript
+\---
 
-  Styling                             Tailwind CSS
+Layer                               Technologies
 
-  Backend                             Node.js, Express.js
+\---
 
-  Database                            MongoDB Atlas, Mongoose (if used in
-                                      the current backend)
+Frontend                            React, Vite, JavaScript
 
-  Authentication                      OTP-based verification and
-                                      database-backed user records
+Styling                             Tailwind CSS
 
-  Internationalization                i18next, react-i18next
+Backend                             Node.js, Express.js
 
-  API communication                   Fetch API or Axios, depending on
-                                      the component
+Database                            MongoDB Atlas, Mongoose (if used in
+the current backend)
 
-  Development tools                   VS Code, npm, Postman / Thunder
-                                      Client, Git
-  -----------------------------------------------------------------------
+Authentication                      OTP-based verification and
+database-backed user records
 
-------------------------------------------------------------------------
+Internationalization                i18next, react-i18next
+
+API communication                   Fetch API or Axios, depending on
+the component
+
+Development tools                   VS Code, npm, Postman / Thunder
+Client, Git
+---
+
+\---
 
 ## 📁 Application Structure
 
@@ -239,7 +245,7 @@ Krishi-Setu/
 This is a representative structure for documentation; use the actual
 directory and file names in your repository.
 
-------------------------------------------------------------------------
+\---
 
 ## 🚀 Getting Started
 
@@ -247,22 +253,22 @@ directory and file names in your repository.
 
 Install the following before running the project:
 
--   [Node.js](https://nodejs.org/) (LTS recommended)
--   npm (included with Node.js)
--   MongoDB Atlas account or a reachable MongoDB instance
--   Git
--   A code editor such as Visual Studio Code
+* [Node.js](https://nodejs.org/) (LTS recommended)
+* npm (included with Node.js)
+* MongoDB Atlas account or a reachable MongoDB instance
+* Git
+* A code editor such as Visual Studio Code
 
-### 1. Clone the repository
+### 1\. Clone the repository
 
 ``` bash
-git clone <YOUR_GITHUB_REPOSITORY_URL>
+git clone <YOUR\_GITHUB\_REPOSITORY\_URL>
 cd Krishi-Setu
 ```
 
 Replace the repository URL with your actual GitHub repository URL.
 
-### 2. Install frontend dependencies
+### 2\. Install frontend dependencies
 
 Open a terminal in the frontend directory:
 
@@ -271,7 +277,7 @@ cd client
 npm install
 ```
 
-### 3. Configure the frontend
+### 3\. Configure the frontend
 
 Create a `.env` file in the frontend directory if the frontend reads its
 API URL from an environment variable.
@@ -279,14 +285,14 @@ API URL from an environment variable.
 Example:
 
 ``` env
-VITE_API_URL=http://localhost:4000
+VITE\_API\_URL=http://localhost:4000
 ```
 
 Use the exact variable name expected by your frontend code. Vite only
-exposes client-side environment variables prefixed with `VITE_`; do not
+exposes client-side environment variables prefixed with `VITE\_`; do not
 put secrets in frontend environment files.
 
-### 4. Start the frontend
+### 4\. Start the frontend
 
 ``` bash
 npm run dev
@@ -295,7 +301,7 @@ npm run dev
 Vite will print the local development URL in the terminal. Open that URL
 in your browser.
 
-### 5. Install backend dependencies
+### 5\. Install backend dependencies
 
 Open another terminal:
 
@@ -304,13 +310,13 @@ cd server
 npm install
 ```
 
-### 6. Configure the backend
+### 6\. Configure the backend
 
 Create a `.env` file in the backend directory. See the [Environment
 Variables](#-environment-variables) section and match the names to the
 variables read by your backend.
 
-### 7. Start the backend
+### 7\. Start the backend
 
 Use the script defined in the backend `package.json`. Common examples
 are:
@@ -328,16 +334,16 @@ npm start
 If neither script exists, check the `scripts` section of
 `server/package.json` and use the configured entry point.
 
-### 8. Verify the application
+### 8\. Verify the application
 
--   Confirm that the backend starts without database connection errors.
--   Confirm that the frontend can reach the backend API.
--   Register a test farmer and a test buyer.
--   Verify the OTP workflow using the configured email/SMS provider.
--   Check that profile information is saved and retrieved from MongoDB.
--   Try the language selector and the main application sections.
+* Confirm that the backend starts without database connection errors.
+* Confirm that the frontend can reach the backend API.
+* Register a test farmer and a test buyer.
+* Verify the OTP workflow using the configured email/SMS provider.
+* Check that profile information is saved and retrieved from MongoDB.
+* Try the language selector and the main application sections.
 
-------------------------------------------------------------------------
+\---
 
 ## 🔐 Environment Variables
 
@@ -349,58 +355,58 @@ backend source code and use the names it actually reads.
 
 ``` env
 PORT=4000
-MONGODB_URI=your_mongodb_connection_string
-CLIENT_URL=http://localhost:5173
+MONGODB\_URI=your\_mongodb\_connection\_string
+CLIENT\_URL=http://localhost:5173
 
 # Configure only if your implementation uses an email provider
-EMAIL_USER=your_email_address
-EMAIL_PASS=your_email_provider_app_password
+EMAIL\_USER=your\_email\_address
+EMAIL\_PASS=your\_email\_provider\_app\_password
 
 # Configure only if your implementation uses an SMS provider
-SMS_PROVIDER_API_KEY=your_sms_provider_api_key
+SMS\_PROVIDER\_API\_KEY=your\_sms\_provider\_api\_key
 ```
 
 ### Frontend `.env` example
 
 ``` env
-VITE_API_URL=http://localhost:4000
+VITE\_API\_URL=http://localhost:4000
 ```
 
 **Important:**
 
--   Never commit `.env` files to GitHub.
--   Add `.env` to `.gitignore`.
--   Do not expose MongoDB credentials, email passwords, SMS API keys, or
-    JWT secrets in frontend code.
--   Use provider-issued credentials and follow the provider's security
-    requirements.
--   If your project uses different variable names, follow the names in
-    the source code.
+* Never commit `.env` files to GitHub.
+* Add `.env` to `.gitignore`.
+* Do not expose MongoDB credentials, email passwords, SMS API keys, or
+JWT secrets in frontend code.
+* Use provider-issued credentials and follow the provider's security
+requirements.
+* If your project uses different variable names, follow the names in
+the source code.
 
-------------------------------------------------------------------------
+\---
 
 ## 🔑 Authentication Flow
 
 The application's authentication workflow is designed around registered
 users and OTP verification.
 
-1.  A user selects the appropriate registration or login flow.
-2.  The frontend collects the required identifier and user information.
-3.  The backend validates the request and checks the user record in
-    MongoDB.
-4.  For OTP verification, the backend creates an OTP record associated
-    with the identifier and delivery channel.
-5.  The OTP is sent through the configured email or SMS service.
-6.  The user submits the OTP.
-7.  The backend checks the OTP, its expiry, and its verification status.
-8.  After successful verification, the application continues the
-    relevant authentication flow and loads the appropriate user profile.
+1. A user selects the appropriate registration or login flow.
+2. The frontend collects the required identifier and user information.
+3. The backend validates the request and checks the user record in
+MongoDB.
+4. For OTP verification, the backend creates an OTP record associated
+with the identifier and delivery channel.
+5. The OTP is sent through the configured email or SMS service.
+6. The user submits the OTP.
+7. The backend checks the OTP, its expiry, and its verification status.
+8. After successful verification, the application continues the
+relevant authentication flow and loads the appropriate user profile.
 
 The backend should enforce OTP expiry, attempt limits, and authorization
 checks. Never trust a user role or verification result supplied only by
 the frontend.
 
-------------------------------------------------------------------------
+\---
 
 ## 🌐 Multilingual Support
 
@@ -423,15 +429,15 @@ locales/
 
 To add or update a translation:
 
-1.  Open the relevant language resource file.
-2.  Add the same translation keys used by the default language.
-3.  Provide the translated text.
-4.  Confirm that the language is registered in the i18next configuration
-    and available in the language selector.
-5.  Test important pages in that language to check layout and text
-    rendering.
+1. Open the relevant language resource file.
+2. Add the same translation keys used by the default language.
+3. Provide the translated text.
+4. Confirm that the language is registered in the i18next configuration
+and available in the language selector.
+5. Test important pages in that language to check layout and text
+rendering.
 
-------------------------------------------------------------------------
+\---
 
 ## 🔌 API Overview
 
@@ -441,32 +447,34 @@ route files.
 
 Typical API responsibilities include:
 
-  -----------------------------------------------------------------------
-  Area                                Responsibility
-  ----------------------------------- -----------------------------------
-  Authentication                      Registration, OTP generation, OTP
-                                      verification, and login-related
-                                      operations
+\---
 
-  Farmer                              Create and retrieve farmer profile
-                                      information
+Area                                Responsibility
 
-  Buyer                               Create and retrieve buyer profile
-                                      information
+\---
 
-  Marketplace                         Marketplace data and related
-                                      operations
+Authentication                      Registration, OTP generation, OTP
+verification, and login-related
+operations
 
-  Equipment                           Equipment rental information
+Farmer                              Create and retrieve farmer profile
+information
 
-  Government                          Government-resource information
-  -----------------------------------------------------------------------
+Buyer                               Create and retrieve buyer profile
+information
+
+Marketplace                         Marketplace data and related
+operations
+
+Equipment                           Equipment rental information
+
+## Government                          Government-resource information
 
 For exact endpoint paths, request bodies, and response formats, refer to
 the backend's route and controller files. Test API requests using
 Postman or Thunder Client.
 
-------------------------------------------------------------------------
+\---
 
 ## 🗄️ Database Overview
 
@@ -474,34 +482,36 @@ Krishi Setu uses MongoDB to persist application data.
 
 The user data model may contain fields such as:
 
-  -----------------------------------------------------------------------
-  Field                               Purpose
-  ----------------------------------- -----------------------------------
-  `name`                              User's name
+\---
 
-  `email`                             Email identifier
+Field                               Purpose
 
-  `phone`                             Mobile number
+\---
 
-  `password`                          Stored password hash, if password
-                                      authentication is enabled
+`name`                              User's name
 
-  `userType`                          Farmer or buyer
+`email`                             Email identifier
 
-  `location`                          Farmer's location
+`phone`                             Mobile number
 
-  `landSize`                          Farmer's land size
+`password`                          Stored password hash, if password
+authentication is enabled
 
-  `crops`                             Crop information
+`userType`                          Farmer or buyer
 
-  `companyName`                       Buyer's company
+`location`                          Farmer's location
 
-  `businessType`                      Buyer's business category
+`landSize`                          Farmer's land size
 
-  `gstNumber`                         Buyer's GST details
+`crops`                             Crop information
 
-  `registeredAt`                      Registration timestamp
-  -----------------------------------------------------------------------
+`companyName`                       Buyer's company
+
+`businessType`                      Buyer's business category
+
+`gstNumber`                         Buyer's GST details
+
+## `registeredAt`                      Registration timestamp
 
 An OTP record may contain an identifier, OTP value or hash, delivery
 channel, creation time, expiry time, and verification status.
@@ -510,83 +520,81 @@ The actual schema is defined by the backend models. Sensitive values
 should be protected, and passwords should be hashed rather than stored
 as plain text.
 
-------------------------------------------------------------------------
+\---
 
 ## 🧪 Testing
 
 Before presenting or deploying the project, test the following
 workflows:
 
--   [ ] Frontend starts successfully.
--   [ ] Backend starts successfully.
--   [ ] MongoDB connection works.
--   [ ] Farmer registration works.
--   [ ] Buyer registration works.
--   [ ] Duplicate email/mobile handling works as intended.
--   [ ] Email OTP flow works with valid and invalid OTPs.
--   [ ] SMS OTP flow works when an SMS provider is configured.
--   [ ] Expired OTPs are rejected.
--   [ ] Farmer profile data is saved and loaded correctly.
--   [ ] Buyer profile data is saved and loaded correctly.
--   [ ] Marketplace page loads.
--   [ ] Equipment rental section loads.
--   [ ] Government resources section loads.
--   [ ] Language switching works.
--   [ ] Layout works on desktop and mobile.
--   [ ] Unauthorized users cannot access protected operations.
+* \[ ] Frontend starts successfully.
+* \[ ] Backend starts successfully.
+* \[ ] MongoDB connection works.
+* \[ ] Farmer registration works.
+* \[ ] Buyer registration works.
+* \[ ] Duplicate email/mobile handling works as intended.
+* \[ ] Email OTP flow works with valid and invalid OTPs.
+* \[ ] SMS OTP flow works when an SMS provider is configured.
+* \[ ] Expired OTPs are rejected.
+* \[ ] Farmer profile data is saved and loaded correctly.
+* \[ ] Buyer profile data is saved and loaded correctly.
+* \[ ] Marketplace page loads.
+* \[ ] Equipment rental section loads.
+* \[ ] Government resources section loads.
+* \[ ] Language switching works.
+* \[ ] Layout works on desktop and mobile.
+* \[ ] Unauthorized users cannot access protected operations.
 
 Use Postman or Thunder Client for backend API testing and the browser
 developer tools for frontend debugging.
 
-------------------------------------------------------------------------
+\---
 
 ## 🔮 Future Enhancements
 
 Potential improvements for future versions include:
 
--   Live farmer-to-buyer product listings and direct enquiries.
--   Product search, filters, and location-based discovery.
--   Secure online payments and order tracking.
--   Real-time chat between farmers and buyers.
--   Equipment booking, availability, and rental management.
--   Verified government-scheme information and eligibility guidance.
--   Weather updates and crop-related notifications.
--   Improved accessibility and voice-based navigation.
--   Stronger account security, rate limiting, and audit logs.
--   Deployment with production monitoring and automated testing.
+* Live farmer-to-buyer product listings and direct enquiries.
+* Product search, filters, and location-based discovery.
+* Secure online payments and order tracking.
+* Real-time chat between farmers and buyers.
+* Equipment booking, availability, and rental management.
+* Verified government-scheme information and eligibility guidance.
+* Weather updates and crop-related notifications.
+* Improved accessibility and voice-based navigation.
+* Stronger account security, rate limiting, and audit logs.
+* Deployment with production monitoring and automated testing.
 
-------------------------------------------------------------------------
+\---
 
 ## 🤝 Contributing
 
 Contributions and suggestions are welcome.
 
-1.  Fork the repository.
+1. Fork the repository.
+2. Create a feature branch:
 
-2.  Create a feature branch:
-
-    ``` bash
+&#x20;   ``` bash
     git checkout -b feature/your-feature-name
     ```
 
-3.  Make focused changes and test them.
+3. Make focused changes and test them.
+4. Commit your changes:
 
-4.  Commit your changes:
-
-    ``` bash
+&#x20;   ``` bash
     git add .
     git commit -m "Add: describe your change"
     ```
 
-5.  Push the branch:
+5. Push the branch:
 
-    ``` bash
+&#x20;   ``` bash
     git push origin feature/your-feature-name
     ```
 
-6.  Open a Pull Request with a clear description of the changes.
+6. Open a Pull Request with a clear description of the changes.
 
-------------------------------------------------------------------------
+\---
 
 ## 👨‍💻 Author
 
@@ -594,10 +602,10 @@ Contributions and suggestions are welcome.
 
 B.Tech -- Computer Science and Information Technology
 
-GitHub: [Add your GitHub profile URL](https://github.com/)\
-LinkedIn: [Add your LinkedIn profile URL](https://www.linkedin.com/)
+GitHub: https://github.com/akashbaraskar  
+LinkedIn: https://www.linkedin.com/in/akash-baraskar-12875323b/ 
 
-------------------------------------------------------------------------
+\---
 
 ## 📄 License
 
@@ -605,13 +613,16 @@ No license has been specified yet. If you intend to make this project
 open source, add a license file (for example, an MIT License) and update
 this section accordingly.
 
-------------------------------------------------------------------------
+\---
 
 ```{=html}
 <p align="center">
 ```
+
 `<strong>`{=html}Krishi Setu --- Connecting Farmers, Buyers, and
 Agricultural Opportunities 🌾`</strong>`{=html}
+
 ```{=html}
 </p>
 ```
+
