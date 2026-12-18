@@ -7,15 +7,12 @@ farmer and buyer profiles, marketplace access, equipment rental
 information, and government-scheme resources through a responsive web
 interface.
 
-> \*\*Project type:\*\* Full-stack web application\\
-> \*\*Frontend:\*\* React, Vite, Tailwind CSS\\
-> \*\*Backend:\*\* Node.js, Express.js\\
-> \*\*Database:\*\* MongoDB Atlas\\
-> \*\*Authentication:\*\* Database-backed user registration and OTP
-> verification\\
-> \*\*Internationalization:\*\* i18next
-
-\---
+Project Type: Full-stack web application
+Frontend: React, Vite, Tailwind CSS
+Backend: Node.js, Express.js
+Database: MongoDB Atlas
+Authentication: Database-backed user registration and OTP verification
+Internationalization: i18next
 
 ## 📌 Table of Contents
 
@@ -605,24 +602,5 @@ B.Tech -- Computer Science and Information Technology
 GitHub: https://github.com/akashbaraskar  
 LinkedIn: https://www.linkedin.com/in/akash-baraskar-12875323b/ 
 
-\---
 
-## 📄 License
-
-No license has been specified yet. If you intend to make this project
-open source, add a license file (for example, an MIT License) and update
-this section accordingly.
-
-\---
-
-```{=html}
-<p align="center">
-```
-
-`<strong>`{=html}Krishi Setu --- Connecting Farmers, Buyers, and
-Agricultural Opportunities 🌾`</strong>`{=html}
-
-```{=html}
-</p>
-```
 
